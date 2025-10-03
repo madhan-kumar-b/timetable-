@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS Department - Session C Timetable</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .header {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        .timetable {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .timetable th, .timetable td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        .timetable th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        .timetable tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        .timetable tr:hover {
+            background-color: #e8f4f8;
+        }
+        .course-cell {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .staff-cell {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        .free-period {
+            background-color: #ecf0f1 !important;
+            color: #95a5a6;
+        }
+        .staff-info {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        .staff-info h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        .staff-item {
+            margin-bottom: 8px;
+            padding: 5px;
+            background-color: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎓 Computer Science Department</h1>
+        <h2>Session C - Weekly Timetable</h2>
+        <p>Academic Year 2024-25</p>
+    </div>
+    
+    <table class="timetable">
+        <thead>
+            <tr>
+                <th>Time/Day</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>9:00-10:00</strong></td>
+                <td class=''><div class='course-cell'>DBMS</div><div class='staff-cell'>Ruth</div></td>
+                <td class=''><div class='course-cell'>Project Lab</div><div class='staff-cell'>Sowbaranika</div></td>
+                <td class=''><div class='course-cell'>Project Lab</div><div class='staff-cell'>Sowbaranika</div></td>
+                <td class=''><div class='course-cell'>Software Engineering</div><div class='staff-cell'>Dhanam</div></td>
+                <td class=''><div class='course-cell'>Big Data</div><div class='staff-cell'>Devi</div></td>
+            </tr>
+            <tr>
+                <td><strong>10:00-11:00</strong></td>
+                <td class=''><div class='course-cell'>RDBMS</div><div class='staff-cell'>Ruth</div></td>
+                <td class=''><div class='course-cell'>Big Data</div><div class='staff-cell'>Devi</div></td>
+                <td class=''><div class='course-cell'>Operating System</div><div class='staff-cell'>K. Devi</div></td>
+                <td class=''><div class='course-cell'>Software Engineering</div><div class='staff-cell'>Dhanam</div></td>
+                <td class='free-period'><div class='course-cell'>Free Period</div></td>
+            </tr>
+            <tr>
+                <td><strong>11:15-12:15</strong></td>
+                <td class=''><div class='course-cell'>Project Lab</div><div class='staff-cell'>Sowbaranika</div></td>
+                <td class=''><div class='course-cell'>DBMS</div><div class='staff-cell'>Ruth</div></td>
+                <td class=''><div class='course-cell'>Operating System</div><div class='staff-cell'>K. Devi</div></td>
+                <td class=''><div class='course-cell'>Big Data</div><div class='staff-cell'>Devi</div></td>
+                <td class=''><div class='course-cell'>Software Engineering</div><div class='staff-cell'>Dhanam</div></td>
+            </tr>
+            <tr>
+                <td><strong>12:15-1:15</strong></td>
+                <td class=''><div class='course-cell'>Big Data</div><div class='staff-cell'>Devi</div></td>
+                <td class=''><div class='course-cell'>RDBMS</div><div class='staff-cell'>Ruth</div></td>
+                <td class=''><div class='course-cell'>Operating System</div><div class='staff-cell'>K. Devi</div></td>
+                <td class=''><div class='course-cell'>Software Engineering</div><div class='staff-cell'>Dhanam</div></td>
+                <td class=''><div class='course-cell'>Software Engineering</div><div class='staff-cell'>Dhanam</div></td>
+            </tr>
+            <tr>
+                <td><strong>2:15-3:15</strong></td>
+                <td class=''><div class='course-cell'>Software Engineering</div><div class='staff-cell'>Dhanam</div></td>
+                <td class=''><div class='course-cell'>Software Engineering</div><div class='staff-cell'>Dhanam</div></td>
+                <td class=''><div class='course-cell'>Software Engineering</div><div class='staff-cell'>Dhanam</div></td>
+                <td class='free-period'><div class='course-cell'>Free Period</div></td>
+                <td class=''><div class='course-cell'>Operating System</div><div class='staff-cell'>K. Devi</div></td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <div class="staff-info">
+        <h3>👩‍🏫 Faculty Information</h3>
+        <div class='staff-item'><strong>Devi:</strong> Big Data</div>
+        <div class='staff-item'><strong>K. Devi:</strong> Operating System</div>
+        <div class='staff-item'><strong>Dhanam:</strong> Software Engineering</div>
+        <div class='staff-item'><strong>Ruth:</strong> DBMS, RDBMS</div>
+        <div class='staff-item'><strong>Sowbaranika:</strong> Project Lab</div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 30px; color: #7f8c8d;">
+        <p>Generated automatically by CS Department Timetable Generator</p>
+        <p>For any queries, contact the Department Office</p>
+    </div>
+</body>
+</html>

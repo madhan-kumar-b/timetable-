@@ -1,0 +1,338 @@
+{
+  "A": {
+    "Monday": {
+      "9:00-10:00": {
+        "course": "C",
+        "staff": "Dhanam"
+      },
+      "10:00-11:00": {
+        "course": "C Lab",
+        "staff": "Dhanam"
+      },
+      "11:15-12:15": {
+        "course": "Information Technology",
+        "staff": "Devi"
+      },
+      "12:15-1:15": {
+        "course": "Information Technology",
+        "staff": "Devi"
+      },
+      "2:15-3:15": {
+        "course": "C Lab",
+        "staff": "Dhanam"
+      }
+    },
+    "Tuesday": {
+      "9:00-10:00": {
+        "course": "C Lab",
+        "staff": "Dhanam"
+      },
+      "10:00-11:00": {
+        "course": "Maths",
+        "staff": "Kanaga"
+      },
+      "11:15-12:15": {
+        "course": "English",
+        "staff": "Vaitheswari"
+      },
+      "12:15-1:15": {
+        "course": "C",
+        "staff": "Dhanam"
+      },
+      "2:15-3:15": {
+        "course": "English",
+        "staff": "Vaitheswari"
+      }
+    },
+    "Wednesday": {
+      "9:00-10:00": {
+        "course": "Maths",
+        "staff": "Kanaga"
+      },
+      "10:00-11:00": {
+        "course": "PST",
+        "staff": "Ruth"
+      },
+      "11:15-12:15": {
+        "course": "Tamil",
+        "staff": "Kartheeswari"
+      },
+      "12:15-1:15": {
+        "course": "Tamil",
+        "staff": "Kartheeswari"
+      },
+      "2:15-3:15": {
+        "course": "PST",
+        "staff": "Ruth"
+      }
+    },
+    "Thursday": {
+      "9:00-10:00": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "10:00-11:00": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "11:15-12:15": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "12:15-1:15": {
+        "course": "Maths",
+        "staff": "Kanaga"
+      },
+      "2:15-3:15": {
+        "course": "Free",
+        "staff": "-"
+      }
+    },
+    "Friday": {
+      "9:00-10:00": {
+        "course": "Maths",
+        "staff": "Kanaga"
+      },
+      "10:00-11:00": {
+        "course": "English",
+        "staff": "Vaitheswari"
+      },
+      "11:15-12:15": {
+        "course": "Tamil",
+        "staff": "Kartheeswari"
+      },
+      "12:15-1:15": {
+        "course": "Tamil",
+        "staff": "Kartheeswari"
+      },
+      "2:15-3:15": {
+        "course": "English",
+        "staff": "Vaitheswari"
+      }
+    }
+  },
+  "B": {
+    "Monday": {
+      "9:00-10:00": {
+        "course": "Multimedia System",
+        "staff": "Ruth"
+      },
+      "10:00-11:00": {
+        "course": "Python",
+        "staff": "Sowbaranika"
+      },
+      "11:15-12:15": {
+        "course": "Python",
+        "staff": "Sowbaranika"
+      },
+      "12:15-1:15": {
+        "course": "Python Lab",
+        "staff": "Sowbaranika"
+      },
+      "2:15-3:15": {
+        "course": "Python Lab",
+        "staff": "Sowbaranika"
+      }
+    },
+    "Tuesday": {
+      "9:00-10:00": {
+        "course": "Tamil",
+        "staff": "Lalitha"
+      },
+      "10:00-11:00": {
+        "course": "Python Lab",
+        "staff": "Sowbaranika"
+      },
+      "11:15-12:15": {
+        "course": "Multimedia System",
+        "staff": "Ruth"
+      },
+      "12:15-1:15": {
+        "course": "Tamil",
+        "staff": "Lalitha"
+      },
+      "2:15-3:15": {
+        "course": "Maths",
+        "staff": "Jayabala"
+      }
+    },
+    "Wednesday": {
+      "9:00-10:00": {
+        "course": "English",
+        "staff": "Simi"
+      },
+      "10:00-11:00": {
+        "course": "English",
+        "staff": "Simi"
+      },
+      "11:15-12:15": {
+        "course": "Maths",
+        "staff": "Jayabala"
+      },
+      "12:15-1:15": {
+        "course": "Maths",
+        "staff": "Jayabala"
+      },
+      "2:15-3:15": {
+        "course": "Tamil",
+        "staff": "Lalitha"
+      }
+    },
+    "Thursday": {
+      "9:00-10:00": {
+        "course": "English",
+        "staff": "Simi"
+      },
+      "10:00-11:00": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "11:15-12:15": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "12:15-1:15": {
+        "course": "English",
+        "staff": "Simi"
+      },
+      "2:15-3:15": {
+        "course": "Maths",
+        "staff": "Jayabala"
+      }
+    },
+    "Friday": {
+      "9:00-10:00": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "10:00-11:00": {
+        "course": "English",
+        "staff": "Simi"
+      },
+      "11:15-12:15": {
+        "course": "Tamil",
+        "staff": "Lalitha"
+      },
+      "12:15-1:15": {
+        "course": "English",
+        "staff": "Simi"
+      },
+      "2:15-3:15": {
+        "course": "Free",
+        "staff": "-"
+      }
+    }
+  },
+  "C": {
+    "Monday": {
+      "9:00-10:00": {
+        "course": "DBMS",
+        "staff": "Ruth"
+      },
+      "10:00-11:00": {
+        "course": "Software Engineering",
+        "staff": "Dhanam"
+      },
+      "11:15-12:15": {
+        "course": "DBMS",
+        "staff": "Ruth"
+      },
+      "12:15-1:15": {
+        "course": "Big Data",
+        "staff": "Devi"
+      },
+      "2:15-3:15": {
+        "course": "Big Data",
+        "staff": "Devi"
+      }
+    },
+    "Tuesday": {
+      "9:00-10:00": {
+        "course": "RDBMS",
+        "staff": "Ruth"
+      },
+      "10:00-11:00": {
+        "course": "Project Lab",
+        "staff": "Sowbaranika"
+      },
+      "11:15-12:15": {
+        "course": "Operating System",
+        "staff": "K. Devi"
+      },
+      "12:15-1:15": {
+        "course": "Project Lab",
+        "staff": "Sowbaranika"
+      },
+      "2:15-3:15": {
+        "course": "RDBMS",
+        "staff": "Ruth"
+      }
+    },
+    "Wednesday": {
+      "9:00-10:00": {
+        "course": "Operating System",
+        "staff": "K. Devi"
+      },
+      "10:00-11:00": {
+        "course": "Software Engineering",
+        "staff": "Dhanam"
+      },
+      "11:15-12:15": {
+        "course": "Project Lab",
+        "staff": "Sowbaranika"
+      },
+      "12:15-1:15": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "2:15-3:15": {
+        "course": "Software Engineering",
+        "staff": "Dhanam"
+      }
+    },
+    "Thursday": {
+      "9:00-10:00": {
+        "course": "Big Data",
+        "staff": "Devi"
+      },
+      "10:00-11:00": {
+        "course": "Big Data",
+        "staff": "Devi"
+      },
+      "11:15-12:15": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "12:15-1:15": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "2:15-3:15": {
+        "course": "Operating System",
+        "staff": "K. Devi"
+      }
+    },
+    "Friday": {
+      "9:00-10:00": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "10:00-11:00": {
+        "course": "Software Engineering",
+        "staff": "Dhanam"
+      },
+      "11:15-12:15": {
+        "course": "Operating System",
+        "staff": "K. Devi"
+      },
+      "12:15-1:15": {
+        "course": "Free",
+        "staff": "-"
+      },
+      "2:15-3:15": {
+        "course": "Software Engineering",
+        "staff": "Dhanam"
+      }
+    }
+  }
+}

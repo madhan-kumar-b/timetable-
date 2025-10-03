@@ -1,0 +1,12 @@
+# No external dependencies required
+# This project uses only Python standard library modules:
+# - json
+# - random
+# - datetime
+# - http.server
+# - socketserver
+# - webbrowser
+# - os
+
+# Python version requirement
+python>=3.6
